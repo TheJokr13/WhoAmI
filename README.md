@@ -1,6 +1,6 @@
 # Hi, I'm Alex!
 
-### Game Developer | 3rd Year Student
+### Game Developer | 4th Year Student
 I build systems, mechanics, and worlds. Currently focused on high-octane combat and fluid movement.
 
 ---
